@@ -24,4 +24,14 @@ public class GravitySwitcher2 : MonoBehaviour
             Physics.gravity = new Vector3(0, -9.81f, 0);
         }
     }
+    // 当有东西进入触发器时
+    void OnTriggerEnter(Collider other)
+    {
+        // 如果撞到的东西的标签是 "Goal"
+        if (other.CompareTag("Goal"))
+        {
+            // 把方块变成蓝色，代表胜利
+            GetComponent<Renderer>().material.color = Color.blue;
+        }
+    }
 }
