@@ -5,12 +5,9 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 0
-    path: Assets/Scenes/SampleScene.scene
-    guid: 99c9720ab356a0642a771bea13969a05
   - enabled: 1
-    path: Assets/Game/SampleScene.scene
-    guid: 409c688831ab8d348a65797f07ba3746
+    path: Assets/Scenes/Level1.scene
+    guid: b97906fe280f5c04a8ccbdb4eb2d0efd
   m_BuildProfiles: []
   m_configObjects: {}
   m_SlimFeaturesWeixinMiniGame:
